@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Foodify</title>
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 40px;
+    background: linear-gradient(90deg, #0b3d2e, #1b7a4a, #2fa36b);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.2);
+}
+
+/* Logo */
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 38px;
+}
+
+.brand {
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffb703;
+}
+
+/* Location */
+.location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #fff;
+}
+
+.location select {
+    background: transparent;
+    border: none;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.location select option {
+    color: #000;
+}
+
+/* Search */
+.search-box {
+    flex: 1;
+    max-width: 420px;
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255,0.95);
+    padding: 8px 14px;
+    border-radius: 30px;
+    margin: 0 30px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+/* Links */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 26px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ecfdf5;
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Underline hover effect */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ffb703;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: #ffb703;
+}
+
+/* Icons */
+.nav-icons {
+    display: flex;
+    gap: 18px;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.nav-icons i:hover {
+    color: #ffb703;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .nav-links {
+        display: none;
+    }
+
+    .search-box {
+        max-width: 260px;
+        margin: 0 15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+    <!-- Logo -->
+    <div class="nav-left">
+        <img src="logo.png" alt="Foodify Logo" class="logo">
+        <span class="brand">foodify</span>
+    </div>
+
+    <!-- Location -->
+    <div class="location">
+        <i class="fa-solid fa-location-dot"></i>
+        <select>
+            <option>Chennai</option>
+            <option>Bangalore</option>
+            <option>Hyderabad</option>
+            <option>Coimbatore</option>
+        </select>
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search fresh food...">
+    </div>
+
+    <!-- Links -->
+    <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Vegetables</a></li>
+        <li><a href="#">Fruits</a></li>
+        <li><a href="#">Spices</a></li>
+    </ul>
+
+    <!-- Icons -->
+    <div class="nav-icons">
+        <i class="fa-solid fa-user"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+    </div>
+</nav>
+
+</body>
+</html>

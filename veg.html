@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foodify | online store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- navbar -->
+    <div class="main">
+      <div class="logo">
+        <h2>
+          <a href="index.html"
+            ><img
+              style="height: 50px"
+              src="images/others/foodifylogo.png"
+              alt=""
+          /></a>
+        </h2>
+      </div>
+      <div class="location">
+        <i class="fa-solid fa-location-dot"></i>
+        <select id="locationSelect" onchange="locationChanged()">
+          <option value="">Select Area</option>
+          <option>Chennai</option>
+          <option>Bangalore</option>
+          <option>Hyderabad</option>
+          <option>Coimbatore</option>
+        </select>
+      </div>
+      <div class="search">
+        <button><i class="fa fa-search"></i></button>
+      </div>
+      <div class="searchbox">
+        <input
+          type="text"
+          name="search"
+          id=""
+          placeholder="Search Fresh groceries.."
+        />
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="veg.html">Vegetables</a></li>
+        <li><a href="furit.html">Fruits</a></li>
+        <li><a href="spices.html">Spices</a></li>
+      </ul>
+
+      <div class="user">
+        <a href="login.html"><i class="fa-solid fa-user"></i></a>
+
+        <a href="cart.html" class="cart-icon">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="cart-count" class="cart-count">0</span>
+        </a>
+      </div>
+    </div>
+    <br /><br /><br /><br />
+
+    <div class="nav"><a href="home.html">Home</a>>>><a href="veg.html">Vegetables</a></div>
+
+    <h3>Fast selling vegitables</h3><br>
+    <div class="product">
+        <div class="card" id="carrot">
+                <a href="carrot.html"><img src="images/vegitables/Carrot1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Carrot</h4>
+                    <p>Price: ₹50/<sub>kg</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Carrot for ₹50')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Carrot', 50 , 'images/vegitables/Carrot1.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+        <div class="card" id="ladyfinger">
+                <a href="ladyfinger.html"><img src="images/vegitables/Lady-Finger1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Lady Fingers</h4>
+                    <p>Price: ₹45/<sub>kg</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Lady-Finger for ₹45')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Lady-Finger', 45 , 'images/vegitables/Lady-Finger1.webp')">Add To Cart</a>
+                </div>
+        </div>
+        
+        <div class="card" id="Tomato">
+                <a href="tomato.html"><img src="images/vegitables/Tomato.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Tomato</h4>
+                    <p>Price: ₹42/<sub>kg</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Tomato for ₹42')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Tomato', 42 , 'images/vegitables/Tomato.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+        <div class="card" id="potato">
+                <a href="potato.html"><img src="images/vegitables/Potato1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Potato</h4>
+                    <p>Price: ₹40/<sub>kg</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Potato for ₹40')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Potato', 40 , 'images/vegitables/Potato1.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+        <div class="card" id="onion">
+                <a href="onion.html"><img src="images/vegitables/onion1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Organic Onion</h4>
+                    <p>Price: ₹26/<sub>kg</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Organic Onion for ₹26')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Organic Onion', 40 , 'images/vegitables/onion1.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+        <div class="card" id="cucumber">
+                <a href="cucmber.html"><img src="images/vegitables/Cucumber1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Cucumber</h4>
+                    <p>Price: ₹35/<sub>kg</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Green Grapes for ₹45')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Green Grapes', 45 , 'images/furits/Grapes-Green1.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+        <div class="card" id="beetroot">
+                <a href="beetroot.html"><img src="images/vegitables/Beetroot1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Beetroot</h4>
+                    <p>Price: ₹60/<sub>kg</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Beetroot for ₹60')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Beetroot', 60 , 'images/vegitables/Beetroot1.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+        <div class="card" id="broccoli">
+                <a href="broccoli.html"><img src="images/vegitables/Broccoli1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Broccoli</h4>
+                    <p>Price: ₹60/<sub>350-500g</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Broccoli for ₹60')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Broccoli', 60 , 'images/vegitables/Broccoli1.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+        <div class="card" id="lemon">
+                <a href="lemon.html"><img src="images/vegitables/Lemon1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Lemon</h4>
+                    <p>Price: ₹35/<sub>250g</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Lemon for ₹35')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Lemon', 35 , 'images/vegitables/Lemon1.webp')">Add To Cart</a>
+                </div>
+        </div>
+
+       <div class="card" id="ginger">
+                <a href="ginger.html"><img src="images/vegitables/Ginger1.webp" alt="" class="card-img-top"></a>
+                <div class="card-body">
+                    <h4>Ginger</h4>
+                    <p>Price: ₹35/<sub>100g</sub></p>
+                    <a href="javascript:void(0);" class="btn btn-success" onclick="alert ('Ordered Sucessfully! You Ordered Ginger for ₹35')">Buy Now</a>
+                    <a href="javascript:void(0);" class="btn btn-outline-secondary" onclick="addToCart('Ginger', 35 , 'images/vegitables/Ginger1.webp')">Add To Cart</a>
+                </div>
+        </div>
+        
+ 
+    </div><br>
+<div class="foot">
+      <p class="links">
+        <a href="index.html"> *Buy Organics & Hydroponics Online </a><br /><br />
+
+        <a href="veg.html">*Organic products delivery </a><br /><br />
+
+        <a href="veg.html">*Hydroponic vegetables online </a><br /><br />
+
+        <a href="veg.html">*Instant grocery delivery </a><br /><br />
+
+        <a href="furit.html">*Fresh organic produce</a>
+      </p>
+
+      <pre class="discreption"><br>
+<b>Buy Organics & Hydroponics Online – Fast & Instant Delivery</b>
+
+Looking to buy Organics & Hydroponics online without stepping out? Foodify makes it easy! Shop from a wide range of premium-quality organic and hydroponic products and get them delivered fresh to your 
+doorstep.
+Every product is sourced with strict quality checks to ensure authenticity, freshness, and reliability. Discover trusted local and global brands—all in one place.
+
+<b>Why Choose Foodify for Organics & Hydroponics?</b>
+
+Premium Quality Assured
+We partner with trusted farmers, brands, and suppliers to bring you the best organic and hydroponic produce.
+
+Wide Selection
+From everyday essentials to special organic picks, Foodify offers unmatched variety to suit every need.
+
+Fast & Instant Delivery
+No long waits—get your Organics & Hydroponics delivered in minutes.
+
+<b>Available Across Major Indian Cities</b>
+
+Foodify currently delivers to Bangalore, Mumbai, Delhi, Chennai, Gurgaon, Ahmedabad, Pune, Noida, Kolkata, and Ghaziabad.
+Not in your city yet? We’re expanding rapidly and will reach you soon!
+
+<b>More Than Just Organics & Hydroponics</b>
+
+With Foodify, grocery shopping is effortless. Explore popular categories like Fresh Vegetables, Fresh Fruits, New Launches, and more. Browse, order, and enjoy fast, fresh, and reliable delivery—only with Foodify.
+</pre>
+
+      <div class="popsearch">
+        <h5>Popular Search :</h5>
+        <p>
+          <b>Products - </b
+          ><a href="veg.html">
+            Beetroot | Lady finger | Potato | Lemon | Mushroom | Onion |
+            Briyani-Masala
+          </a>
+        </p>
+        <p>
+          <b>Categories - </b
+          ><a href="furit.html">
+            Fresh fruits | Fresh vegetables | Spices | Butter price | Paneer
+            price
+          </a>
+        </p>
+        <p>
+          <b>Brands - </b
+          ><a href="spices.html">
+            Aashirvaad | Aachi | Aashirvaad Atta | Too Yumm | Lays | Fortune Oil
+            | Superyou
+          </a>
+        </p>
+      </div>
+    </div>
+    <div class="end">
+      <div class="social">
+        <img src="images/others/foodifylogo.png" alt="logo" />
+        <div class="social-icons">
+          <a
+            href="www.instagram.com"
+            aria-label="Instagram"
+            style="color: rgb(197, 18, 108)"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="www.facebook.com" aria-label="Facebook" style="color: blue"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="www.whatsapp.com" aria-label="WhatsApp" style="color: green"
+            ><i class="fab fa-whatsapp"></i
+          ></a>
+          <a
+            href="www.linkedin.com"
+            aria-label="LinkedIn"
+            style="color: rgb(5, 147, 194)"
+            ><i class="fab fa-linkedin"></i
+          ></a>
+        </div>
+      </div>
+
+      <div class="indicator">
+        <p><a href="index.html">HOME</a></p>
+        <p><a href="index.html">ABOUT</a></p>
+        <p><a href="cart.html">CART</a></p>
+        <p><a href="login.html">LOGIN</a></p>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>Foodify</h3>
+          <p>
+            Foodify is your trusted online grocery store delivering fresh
+            vegetables, fruits, and spices right to your doorstep.
+          </p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Customer Support</h3>
+          <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fa-solid fa-envelope"></i> support@foodify.com</p>
+          <p><i class="fa-solid fa-clock"></i> 9:00 AM – 9:00 PM</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="veg.html">Vegetables</a></li>
+            <li><a href="furit.html">Fruits</a></li>
+            <li><a href="spices.html">Spices</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>Help</h3>
+          <ul>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="orders.html">Order Tracking</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Foodify. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="cart.js"></script>
+    <script src="orders.js"></script>
+  </body>
+</html>
